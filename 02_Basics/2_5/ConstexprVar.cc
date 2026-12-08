@@ -12,7 +12,9 @@ int func(const int val)
 
 int main()
 {
-    constexpr int v = 2 * 3 * 5;
+    // val und temp sind read only
+    // und v ist read /write
+    constexpr int v = 2 * 3 * 5; // mit constexpr wird das was rechts steht schon zu Compile Zeit berechnet, dh während der laufzeit würde hier rechts direkt 30 stehen, compiler hätte das für uns vor gerechnet
     std::cout << func(v) << '\n';
 
     return 0;

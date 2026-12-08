@@ -7,7 +7,7 @@ int main()
 {
     // 0..(5-1)
     //                        0   1    2   3   4
-    std::int32_t array1[5] = {10, 11, 12, 13, 14};
+    std::int32_t array1[5] = {1, 11, 12, 13, 19};
 
     std::cout << array1[0] << '\n'; // read
     std::cout << array1[1] << '\n'; // read

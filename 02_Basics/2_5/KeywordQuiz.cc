@@ -19,7 +19,7 @@ constexpr std::uint32_t sum(const std::uint32_t n)
 int main()
 {
     constexpr std::uint32_t n = 10;
-    constexpr std::uint32_t s = sum(n);
+    const std::uint32_t s = sum(n);
 
     std::cout << "Sum from 0..10: " << s << std::endl;
 

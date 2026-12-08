@@ -6,18 +6,17 @@
 
 int main()
 {
-    char array1[] = {'A', 'B', 'C', '\0'};
+    char array1[] = "Hello World!";
+    std::cout << array1 << std::endl;
 
-    std::uint32_t len = 0;
-    while (true)
+    std::uint32_t i = 0;
+
+    while (array1[i] != '\0')
     {
-        if (array1[len] != '\0')
-            ++len;
-        else
-            break;
+        i += 1;
     }
+    std::cout << "String length: " << i << std::endl;
 
-    std::cout << "Length: " << len << '\n';
 
     return 0;
 }

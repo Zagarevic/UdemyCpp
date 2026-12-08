@@ -5,7 +5,7 @@
 
 int main()
 {
-    constexpr static auto len = std::uint32_t{4};
+    constexpr static auto len = std::int32_t{4};
 
     std::int32_t array1[len] = {1, 4, 7, 12};
     std::int32_t array2[len]{};

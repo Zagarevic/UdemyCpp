@@ -3,9 +3,10 @@
 
 int func(const int val)
 {
+
     static int counter = 0;
 
-    const int temp = val * 2;
+    const int temp = val * 2; // temp ist eine stack variable , sie wird immer aufgerufen, während counter nur einmal abgespeichert wird
 
     ++counter;
     std::cout << "Counter: " << counter << "\n";

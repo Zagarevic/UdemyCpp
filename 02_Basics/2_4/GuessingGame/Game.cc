@@ -15,7 +15,7 @@ void game()
         std::cout << "Please enter your number: ";
         std::cin >> number;
 
-        if (number >= 0 && number <= 10)
+        if (number > 0 && number <= 10)
         {
             if (number == 4)
             {

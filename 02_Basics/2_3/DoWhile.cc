@@ -3,16 +3,16 @@
 
 int main()
 {
-    std::int32_t sum = 10;
+    std::int32_t sum = 10U;  // Zahlenkonstante 0 vom Typ unsigned int ist.
 
     do
     {
         std::cout << "\nCurrent Sum: " << sum << " Enter the next value: ";
-        std::int32_t input = 0;
+        std::int32_t input = 0U;
         std::cin >> input;
 
         sum += input;
-    } while (sum < 10);
+    } while (sum < 10U);
 
     return 0;
 }

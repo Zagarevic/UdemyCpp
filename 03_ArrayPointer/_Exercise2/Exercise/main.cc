@@ -4,6 +4,13 @@
 std::int32_t *array_constructor(const std::int32_t value,
                                 const std::size_t length)
 {
+    auto *arr_value = new std::int32_t[length];
+
+    for (std::size_t i = 0; i < length; i++)
+    {
+        arr_value[i] = value;
+    }
+    return arr_value;
 }
 
 int main()
